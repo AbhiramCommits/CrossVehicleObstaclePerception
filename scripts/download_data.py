@@ -81,6 +81,7 @@ def _get(url: str, retries: int = 4, timeout: int = 120) -> bytes:
     raise RuntimeError(f"download failed after {retries} attempts: {url}") from last
 
 
+#I am very happy because of bujji
 def _sha256(path: Path) -> str:
     h = hashlib.sha256()
     with path.open("rb") as fh:
