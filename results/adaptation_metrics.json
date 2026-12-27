@@ -102,8 +102,8 @@
   },
   "source_domain": "kitti (sedan camera)",
   "target_domain": "bdd100k (truck-camera style transfer)",
-  "checkpoint_in": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/baseline_checkpoint.pt",
-  "checkpoint": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/adapted_checkpoint.pt",
+  "checkpoint_in": "results/baseline_checkpoint.pt",
+  "checkpoint": "results/adapted_checkpoint.pt",
   "target_before": {
     "map50": 0.10091374048859728,
     "map75": 0.035495051226293026,

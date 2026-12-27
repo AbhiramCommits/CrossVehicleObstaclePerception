@@ -100,7 +100,7 @@
       "gamma": 1.0
     }
   },
-  "checkpoint": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/student_checkpoint.pt",
+  "checkpoint": "results/student_checkpoint.pt",
   "dataset": "test_bdd100k",
   "gradient_check": {
     "checks": [

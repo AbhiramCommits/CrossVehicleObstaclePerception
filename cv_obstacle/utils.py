@@ -16,6 +16,8 @@ from typing import Any, Dict, Iterator, Optional
 import numpy as np
 import torch
 
+REPO_ROOT = Path(__file__).resolve().parents[1]
+
 
 def seed_everything(seed: int = 42) -> None:
     random.seed(seed)
@@ -123,7 +125,8 @@ def save_json(payload: Dict[str, Any], path: str | Path) -> Path:
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as fh:
-        json.dump(_jsonable(payload), fh, indent=2)
+        # Paths in saved results are relative to the repo.
+        fh.write(json.dumps(_jsonable(payload), indent=2).replace(f"{REPO_ROOT}/", ""))
     return path
 
 

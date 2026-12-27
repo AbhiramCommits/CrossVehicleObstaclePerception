@@ -100,8 +100,8 @@
       "gamma": 1.0
     }
   },
-  "teacher_checkpoint": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/adapted_checkpoint.pt",
-  "student_checkpoint": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/student_checkpoint.pt",
+  "teacher_checkpoint": "results/adapted_checkpoint.pt",
+  "student_checkpoint": "results/student_checkpoint.pt",
   "student_model": "yolov8n",
   "temperature": 4.0,
   "alpha": 0.5,
@@ -459,7 +459,7 @@
       "frozen": 11891264
     },
     "used_kd": true,
-    "checkpoint": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/student_checkpoint.pt"
+    "checkpoint": "results/student_checkpoint.pt"
   },
   "no_kd_training": {
     "history": [
@@ -661,7 +661,7 @@
       "frozen": 11891264
     },
     "used_kd": false,
-    "checkpoint": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/student_no_kd.pt"
+    "checkpoint": "results/student_no_kd.pt"
   },
   "runtime_seconds": 143.46
 }

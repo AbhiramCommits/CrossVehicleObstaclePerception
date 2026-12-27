@@ -316,7 +316,7 @@
       "trainable": 16417064,
       "frozen": 26854464
     },
-    "checkpoint": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/baseline_checkpoint.pt"
+    "checkpoint": "results/baseline_checkpoint.pt"
   },
   "val": {
     "map50": 0.2692511856002324,
@@ -366,7 +366,7 @@
     "eval_seconds": 27.007,
     "peak_memory_mb": 1653.0
   },
-  "checkpoint": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/baseline_checkpoint.pt",
+  "checkpoint": "results/baseline_checkpoint.pt",
   "runtime_seconds": 106.63,
   "scratch": {
     "training": {
@@ -538,7 +538,7 @@
         "trainable": 43271528,
         "frozen": 0
       },
-      "checkpoint": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/scratch_checkpoint.pt"
+      "checkpoint": "results/scratch_checkpoint.pt"
     },
     "val": {
       "map50": 0.0,
@@ -595,7 +595,7 @@
       "trainable": 43271528,
       "frozen": 0
     },
-    "checkpoint": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/scratch_checkpoint.pt"
+    "checkpoint": "results/scratch_checkpoint.pt"
   },
   "comparison": {
     "transfer_map50": 0.2692511856002324,

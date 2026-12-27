@@ -100,7 +100,7 @@
       "gamma": 1.0
     }
   },
-  "checkpoint": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/student_checkpoint.pt",
+  "checkpoint": "results/student_checkpoint.pt",
   "num_draws": 80,
   "score_threshold": 0.5,
   "iou_threshold": 0.5,
