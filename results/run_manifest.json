@@ -20,15 +20,15 @@
     "cpu_model": "Apple M3"
   },
   "commands": {
-    "download": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/.venv/bin/python scripts/download_data.py",
-    "train": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/.venv/bin/python -m cv_obstacle.cli train --config configs/pipeline_cpu.yaml --dataset kitti --epochs 1 --scratch-epochs 1 --scratch-images 24 --val-eval-images 24 --out results/baseline_checkpoint.pt",
-    "adapt": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/.venv/bin/python -m cv_obstacle.cli adapt --config configs/pipeline_cpu.yaml --checkpoint results/baseline_checkpoint.pt --epochs 1 --max-images 16 --self-training-epochs 1 --out results/adapted_checkpoint.pt",
-    "distill": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/.venv/bin/python -m cv_obstacle.cli distill --config configs/pipeline_cpu.yaml --teacher results/adapted_checkpoint.pt --student yolov8n --epochs 4 --out results/student_checkpoint.pt",
-    "benchmark": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/.venv/bin/python -m cv_obstacle.cli benchmark --config configs/pipeline_cpu.yaml --teacher results/adapted_checkpoint.pt --student results/student_checkpoint.pt --runs 12 --out results/benchmark_report.json",
-    "optimize": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/.venv/bin/python -m cv_obstacle.cli optimize --config configs/pipeline_cpu.yaml --checkpoint results/student_checkpoint.pt --dataset test_bdd100k --iterations 30 --out results/optimization_report.json",
-    "yield": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/.venv/bin/python -m cv_obstacle.cli yield --config configs/pipeline_cpu.yaml --checkpoint results/student_checkpoint.pt --dataset test_bdd100k --draws 80 --out results/monte_carlo_yield.json",
-    "plots": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/.venv/bin/python -m cv_obstacle.cli plot --config configs/pipeline_cpu.yaml",
-    "summary": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/.venv/bin/python -m cv_obstacle.cli summary --config configs/pipeline_cpu.yaml"
+    "download": ".venv/bin/python scripts/download_data.py",
+    "train": ".venv/bin/python -m cv_obstacle.cli train --config configs/pipeline_cpu.yaml --dataset kitti --epochs 1 --scratch-epochs 1 --scratch-images 24 --val-eval-images 24 --out results/baseline_checkpoint.pt",
+    "adapt": ".venv/bin/python -m cv_obstacle.cli adapt --config configs/pipeline_cpu.yaml --checkpoint results/baseline_checkpoint.pt --epochs 1 --max-images 16 --self-training-epochs 1 --out results/adapted_checkpoint.pt",
+    "distill": ".venv/bin/python -m cv_obstacle.cli distill --config configs/pipeline_cpu.yaml --teacher results/adapted_checkpoint.pt --student yolov8n --epochs 4 --out results/student_checkpoint.pt",
+    "benchmark": ".venv/bin/python -m cv_obstacle.cli benchmark --config configs/pipeline_cpu.yaml --teacher results/adapted_checkpoint.pt --student results/student_checkpoint.pt --runs 12 --out results/benchmark_report.json",
+    "optimize": ".venv/bin/python -m cv_obstacle.cli optimize --config configs/pipeline_cpu.yaml --checkpoint results/student_checkpoint.pt --dataset test_bdd100k --iterations 30 --out results/optimization_report.json",
+    "yield": ".venv/bin/python -m cv_obstacle.cli yield --config configs/pipeline_cpu.yaml --checkpoint results/student_checkpoint.pt --dataset test_bdd100k --draws 80 --out results/monte_carlo_yield.json",
+    "plots": ".venv/bin/python -m cv_obstacle.cli plot --config configs/pipeline_cpu.yaml",
+    "summary": ".venv/bin/python -m cv_obstacle.cli summary --config configs/pipeline_cpu.yaml"
   },
   "stage_seconds": {
     "download": 1.63,

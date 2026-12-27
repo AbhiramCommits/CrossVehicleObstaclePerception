@@ -57,7 +57,7 @@
     }
   },
   "student_onnx": {
-    "path": "/Users/abhiramkasireddi/CrossVehicleObstaclePerception/results/student.onnx",
+    "path": "results/student.onnx",
     "size_mb": 55.13,
     "export_seconds": 1.86,
     "latency": {
